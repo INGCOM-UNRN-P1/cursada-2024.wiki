@@ -1,5 +1,5 @@
 # Qué es git?
-Git es una herramienta que nos ayudará a manejar nuestros archivos en la materia al almacenarlos en la nube (en repositorios) en la materia.
+Git es una herramienta que nos ayudará a manejar nuestros archivos en la materia al almacenarlos en la nube (en repositorios).
 
 # Comenzar
 Debemos crear nuestra cuenta cuenta en github.com y luego iniciar sesión en git a travez de nuestra terminal con [`gh auth login` ](https://cli.github.com/manual/gh_auth_login)
