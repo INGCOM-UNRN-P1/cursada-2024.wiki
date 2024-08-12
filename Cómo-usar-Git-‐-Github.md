@@ -16,3 +16,6 @@ Para subir nuestros ejercicios debemos correr:
 2. `git commit -m MENSAJE` para crear un commit (Un cambio).
 3. `git push` para subir los cambios.
 
+
+
+~ Wiki made by [loloide ＊](https://github.com/loloide) 
