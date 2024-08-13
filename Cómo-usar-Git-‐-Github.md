@@ -1,21 +1,24 @@
-# Qué es git?
+# ¿Qué es git?
 Git es una herramienta que nos ayudará a manejar nuestros archivos en la materia al almacenarlos en la nube (en repositorios).
 
-# Comenzar
-Debemos crear nuestra cuenta cuenta en github.com y luego iniciar sesión en git a travez de nuestra terminal con [`gh auth login` ](https://cli.github.com/manual/gh_auth_login)
+# Configuración de la herramienta
+Debemos crear nuestra cuenta en github.com y luego iniciar sesión en git a través de nuestra terminal con [`gh auth login`](https://cli.github.com/manual/gh_auth_login)
 
-Una vez ya iniciados sesión debemos clonar el repositorio creado para nosotros con el [link](https://classroom.github.com/a/0xzFqx73) que nos enviaron al mail.
+# Clonando el repositorio
+Una vez ya iniciada sesión debemos clonar el repositorio creado para nosotros con el link que se envía por email.
 
-Para clonar el repositorio debemos copiar el link de nuestro repositorio, para eso clickeamos el botón verde que dice "Codigo", elegimos la opción de `https` y copiamos esa URL.
+Para clonarlo, debemos copiar el link de nuestro repositorio, para eso clickeamos el botón verde que dice "Code", elegimos la opción de `https` y copiamos esa URL.
 
-Vamos a nuestra terminal y corremos `git clone LINK_DEL_REPO` en la carpeta donde queremos guardar el repositorio.
+![image](https://github.com/user-attachments/assets/507b3976-2111-4e4b-87cc-35631e5e90c4)
 
-# Subir trabajos
+Con esa dirección copiada, corremos `git clone <link en el portapapeles>` en la carpeta donde queremos guardar el repositorio.
+
+# Guardar cambios
 Para subir nuestros ejercicios debemos correr:
-1. `git add .` para agregar los archivos.
-2. `git commit -m MENSAJE` para crear un commit (Un cambio).
+1. `git add <nombre del archivo>` para agregar los archivos.
+2. `git commit -m "MENSAJE"` para crear un commit (Un cambio).
 3. `git push` para subir los cambios.
 
 
-#
-~ Wiki made by [loloide ＊](https://github.com/loloide) 
+***
+~ Con aportes de [loloide ＊](https://github.com/loloide) 
