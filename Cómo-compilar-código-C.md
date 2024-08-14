@@ -1,0 +1,39 @@
+# Compilar con GCC
+GNU Compiler Collection ([GCC](https://gcc.gnu.org/)) es una colección de compiladores, entre los cuales incluye al lenguaje de programación C.
+
+Teniendo las siguientes lineas de codigo.
+
+```C
+#include <stdio.h>
+
+/*
+ *  1. Hola Mundo
+ *  Desarrollar un programa que muestre por STDOUT el mensaje "Hola Mundo C!".
+ *  Indicar en un comentario la instrucción de compilación con GCC 
+ *  por línea de comandos.
+ */
+
+
+int main()
+{
+    printf("Hola Mundo C!\n");
+    return 0;
+}
+```
+
+Para compilar el código, ejecutamos el siguiente comando:
+```bash
+$ gcc ejercicio1.c
+```
+De compilar correctamente, se genera un archivo ejecutable nombrado por defecto `a.out`.
+Para dar un _nombre específico_, al archivo ejecutable, se usa la opción `-o`. Por ejemplo, si el archivo ejecutable tendrá el nombre de `ejercicio1`, el comando será:
+
+```bash
+$ gcc ejercicio1.c -o ejercicio1
+```
+
+Para ejecutar el programa:
+```bash
+$ ./ejercicio1
+"Hola Mundo C!"
+```
