@@ -1,7 +1,7 @@
 # Compilar con GCC
 GNU Compiler Collection ([GCC](https://gcc.gnu.org/)) es una colección de compiladores, entre los cuales incluye al lenguaje de programación C.
 
-Teniendo las siguientes lineas de codigo.
+Teniendo las siguientes líneas de código, en un archivo llamado `ejercicio1.c`.
 
 ```C
 #include <stdio.h>
@@ -23,7 +23,7 @@ int main()
 
 Para compilar el código, ejecutamos el siguiente comando:
 ```bash
-$ gcc ejercicio1.c
+$> gcc ejercicio1.c
 ```
 De compilar correctamente, se genera un archivo ejecutable nombrado por defecto `a.out`.
 Para dar un _nombre específico_, al archivo ejecutable, se usa la opción `-o`. Por ejemplo, si el archivo ejecutable tendrá el nombre de `ejercicio1`, el comando será:
@@ -31,8 +31,15 @@ Para dar un _nombre específico_, al archivo ejecutable, se usa la opción `-o`.
 ```bash
 $ gcc ejercicio1.c -o ejercicio1
 ```
+Se recomienda, _**fuertemente**_, utilizar las verificaciones adicionales del compilador, las mismas se agregan al compilar:
 
-Para ejecutar el programa:
+```bash
+$> gcc ejercicio1.c -Wall -Wextra -o ejercicio1
+```
+De esta manera, el compilador les avisará sobre situaciones que _potencialmente_ pueden ser problemáticas y no estrictamente un error.
+
+
+Finalmente, para ejecutar el programa:
 ```bash
 $ ./ejercicio1
 "Hola Mundo C!"
